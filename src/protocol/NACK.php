@@ -13,7 +13,7 @@
  *
  */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
 class NACK extends AcknowledgePacket{
     public static $ID = 0xa0;

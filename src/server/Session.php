@@ -13,22 +13,22 @@
  *
  */
 
-namespace pocketraknet\server;
+namespace glassraknet\server;
 
-use pocketraknet\protocol\ACK;
-use pocketraknet\protocol\CLIENT_CONNECT_DataPacket;
-use pocketraknet\protocol\CLIENT_DISCONNECT_DataPacket;
-use pocketraknet\protocol\CLIENT_HANDSHAKE_DataPacket;
-use pocketraknet\protocol\DATA_PACKET_0;
-use pocketraknet\protocol\DATA_PACKET_4;
-use pocketraknet\protocol\DataPacket;
-use pocketraknet\protocol\EncapsulatedPacket;
-use pocketraknet\protocol\NACK;
-use pocketraknet\protocol\Packet;
-use pocketraknet\protocol\PING_DataPacket;
-use pocketraknet\protocol\PONG_DataPacket;
-use pocketraknet\protocol\SERVER_HANDSHAKE_DataPacket;
-use pocketraknet\RakLib;
+use glassraknet\protocol\ACK;
+use glassraknet\protocol\CLIENT_CONNECT_DataPacket;
+use glassraknet\protocol\CLIENT_DISCONNECT_DataPacket;
+use glassraknet\protocol\CLIENT_HANDSHAKE_DataPacket;
+use glassraknet\protocol\DATA_PACKET_0;
+use glassraknet\protocol\DATA_PACKET_4;
+use glassraknet\protocol\DataPacket;
+use glassraknet\protocol\EncapsulatedPacket;
+use glassraknet\protocol\NACK;
+use glassraknet\protocol\Packet;
+use glassraknet\protocol\PING_DataPacket;
+use glassraknet\protocol\PONG_DataPacket;
+use glassraknet\protocol\SERVER_HANDSHAKE_DataPacket;
+use glassraknet\RakLib;
 
 /**
  * One connected peer.

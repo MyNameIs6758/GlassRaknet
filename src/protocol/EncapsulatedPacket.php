@@ -19,9 +19,9 @@
  *
 */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
-use pocketraknet\Binary;
+use glassraknet\Binary;
 
 class EncapsulatedPacket{
 

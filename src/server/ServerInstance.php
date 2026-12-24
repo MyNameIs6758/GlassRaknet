@@ -13,9 +13,9 @@
  *
  */
 
-namespace pocketraknet\server;
+namespace glassraknet\server;
 
-use pocketraknet\protocol\EncapsulatedPacket;
+use glassraknet\protocol\EncapsulatedPacket;
 
 interface ServerInstance{
 

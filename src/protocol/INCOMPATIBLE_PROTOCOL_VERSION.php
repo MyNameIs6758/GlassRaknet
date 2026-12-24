@@ -1,8 +1,8 @@
 <?php
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
-use pocketraknet\RakLib;
+use glassraknet\RakLib;
 
 class INCOMPATIBLE_PROTOCOL_VERSION extends OfflineMessage {
 

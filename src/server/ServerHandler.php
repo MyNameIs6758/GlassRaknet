@@ -13,11 +13,11 @@
  *
  */
 
-namespace pocketraknet\server;
+namespace glassraknet\server;
 
-use pocketraknet\Binary;
-use pocketraknet\protocol\EncapsulatedPacket;
-use pocketraknet\RakLib;
+use glassraknet\Binary;
+use glassraknet\protocol\EncapsulatedPacket;
+use glassraknet\RakLib;
 
 class ServerHandler{
 

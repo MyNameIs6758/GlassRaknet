@@ -19,7 +19,7 @@
  *
 */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
 class PING_DataPacket extends Packet{
     public static $ID = 0x00;

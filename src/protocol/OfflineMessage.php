@@ -13,9 +13,9 @@
   *
   */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
-use pocketraknet\RakLib;
+use glassraknet\RakLib;
 
 /**
  * Base class for offline messages (handshake and discovery).

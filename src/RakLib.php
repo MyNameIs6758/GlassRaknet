@@ -15,7 +15,7 @@ declare(strict_types=1);
  *
  */
 
-namespace pocketraknet;
+namespace glassraknet;
 abstract class RakLib{
     const VERSION = "0.8.0";
     const PROTOCOL = 8;

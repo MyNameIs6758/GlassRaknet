@@ -13,9 +13,9 @@
  *
  */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
-use pocketraknet\RakLib;
+use glassraknet\RakLib;
 
 class UNCONNECTED_PING extends OfflineMessage{
     public static $ID = 0x01;

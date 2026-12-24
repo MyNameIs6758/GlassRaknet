@@ -19,7 +19,7 @@
  *
 */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
 class PONG_DataPacket extends Packet
 {

@@ -19,7 +19,7 @@
  *
 */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
 
 abstract class DataPacket extends Packet{

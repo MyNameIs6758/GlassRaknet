@@ -13,9 +13,9 @@
  *
  */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
-use pocketraknet\Binary;
+use glassraknet\Binary;
 
 
 abstract class AcknowledgePacket extends Packet{

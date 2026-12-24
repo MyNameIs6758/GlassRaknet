@@ -13,7 +13,7 @@
  *
  */
 
-namespace pocketraknet\utils;
+namespace glassraknet\utils;
 
 /**
  * Logging contract required by RakLib.

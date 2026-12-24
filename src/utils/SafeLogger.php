@@ -13,7 +13,7 @@
    *
    */
 
-namespace pocketraknet\utils;
+namespace glassraknet\utils;
 
 /**
  * Guards every call to the host logger.

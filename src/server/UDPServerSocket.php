@@ -19,9 +19,9 @@
  *
 */
 
-namespace pocketraknet\server;
+namespace glassraknet\server;
 
-use pocketraknet\utils\Logger;
+use glassraknet\utils\Logger;
 
 class UDPServerSocket{
     /**

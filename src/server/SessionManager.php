@@ -13,9 +13,9 @@
  *
  */
 
-namespace pocketraknet\server;
+namespace glassraknet\server;
 
-use pocketraknet\Binary;
+use glassraknet\Binary;
 use pocketraknet\protocol\ACK;
 use pocketraknet\protocol\ADVERTISE_SYSTEM;
 use pocketraknet\protocol\DATA_PACKET_0;

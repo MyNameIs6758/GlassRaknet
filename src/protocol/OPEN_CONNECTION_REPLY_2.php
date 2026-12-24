@@ -13,9 +13,9 @@
  *
  */
 
-namespace pocketraknet\protocol;
+namespace glassraknet\protocol;
 
-use pocketraknet\RakLib;
+use glassraknet\RakLib;
 
 class OPEN_CONNECTION_REPLY_2 extends OfflineMessage{
     public static $ID = 0x08;
