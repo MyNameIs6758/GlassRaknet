@@ -1,6 +1,6 @@
 {
-    "name": "pocketreactor/pocketraknet",
-    "description": "UDP network library that follows the RakNet protocol, for PocketReactor",
+    "name": "mynameis6758/glassraknet",
+    "description": "UDP network library that follows the RakNet protocol, for Glass",
     "type": "library",
     "license": "GPL-3.0-or-later",
     "require": {
@@ -15,10 +15,10 @@
         "phpunit/phpunit": "^10.5"
     },
     "autoload": {
-        "psr-4": { "pocketraknet\\": "src/" }
+        "psr-4": { "glassraknet\\": "src/" }
     },
     "autoload-dev": {
-        "psr-4": { "pocketraknet\\tests\\": "tests/" }
+        "psr-4": { "glassraknet\\tests\\": "tests/" }
     },
     "config": {
         "sort-packages": true
