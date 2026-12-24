@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1)
+
 /*
  * RakLib network library
  *
@@ -14,39 +16,6 @@
  */
 
 namespace pocketraknet;
-
-
-//Dependencies check. Skipped when POCKETRAKNET_SKIP_DEPENDENCY_CHECK is defined, so that the
-//protocol and Session classes can be unit-tested on a plain PHP without pmmpthread.
-if(!defined("POCKETRAKNET_SKIP_DEPENDENCY_CHECK")){
-$errors = 0;
-if(version_compare("8.2", PHP_VERSION) > 0){
-    echo "[CRITICAL] Use PHP >= 8.2" . PHP_EOL;
-    ++$errors;
-}
-
-if(!extension_loaded("sockets")){
-    echo "[CRITICAL] Unable to find the Socket extension." . PHP_EOL;
-    ++$errors;
-}
-
-if(!extension_loaded("pmmpthread")){
-    echo "[CRITICAL] Unable to find the pmmpthread extension." . PHP_EOL;
-    ++$errors;
-}else{
-    $pmmpthread_version = phpversion("pmmpthread");
-    if(version_compare($pmmpthread_version, "6.0.0") < 0){
-        echo "[CRITICAL] pmmpthread >= 6.0.0 is required, while you have $pmmpthread_version.";
-        ++$errors;
-    }
-}
-
-if($errors > 0){
-    exit(1); //Exit with error
-}
-unset($errors);
-}
-
 abstract class RakLib{
     const VERSION = "0.8.0";
     const PROTOCOL = 8;
