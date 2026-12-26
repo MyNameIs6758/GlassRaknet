@@ -91,7 +91,7 @@ class RakLibServer extends \pmmp\thread\Thread{
         //its own guard. See SafeLogger for why logging must never be able to throw here.
         static $safe = null;
         if($safe === null){
-                $safe = new \pocketraknet\utils\SafeLogger($this->logger);
+                $safe = new \glassraknet\utils\SafeLogger($this->logger);
         }
         return $safe;
     }
